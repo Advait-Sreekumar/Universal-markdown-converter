@@ -1,0 +1,9 @@
+# Ignore Pandoc installers
+*.msi
+
+# Ignore the uploads folder (we don't want to push user files to Github!)
+uploads/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
